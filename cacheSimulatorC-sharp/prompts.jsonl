@@ -1,0 +1,214 @@
+{"prompt": "Can someone explain the concept of recursion in a simple way?"}
+{"prompt": "What's the difference between an array and a linked list?"}
+{"prompt": "I'm having trouble understanding pointers. Any good tutorials?"}
+{"prompt": "Can you explain the MVC pattern?"}
+{"prompt": "What is the time complexity of a binary search?"}
+{"prompt": "How does a hash table work?"}
+{"prompt": "Can someone explain the difference between TCP and UDP?"}
+{"prompt": "What are the main principles of object-oriented programming?"}
+{"prompt": "Can you explain what a virtual machine is?"}
+{"prompt": "What's the difference between a compiler and an interpreter?"}
+{"prompt": "How do I implement a queue using two stacks?"}
+{"prompt": "What's the difference between SQL and NoSQL databases?"}
+{"prompt": "Can someone explain Big O notation?"}
+{"prompt": "What is polymorphism?"}
+{"prompt": "How does dynamic programming work?"}
+{"prompt": "What is the purpose of an operating system?"}
+{"prompt": "Can you explain the producer-consumer problem?"}
+{"prompt": "What are REST APIs?"}
+{"prompt": "What's the difference between concurrency and parallelism?"}
+{"prompt": "How does garbage collection work in Java?"}
+{"prompt": "When is the next assignment for COSC 310 due?"}
+{"prompt": "Anyone else struggling with the last question on the homework?"}
+{"prompt": "Can we work in pairs for the final project?"}
+{"prompt": "What are the requirements for the final project?"}
+{"prompt": "I need help debugging my code for the assignment."}
+{"prompt": "Can I get an extension on the assignment deadline?"}
+{"prompt": "Does anyone have the starter code for the project?"}
+{"prompt": "What is the late submission policy for assignments?"}
+{"prompt": "How do I submit the assignment?"}
+{"prompt": "Can someone help me with the database schema for the project?"}
+{"prompt": "What programming language are we supposed to use for the assignment?"}
+{"prompt": "Are we allowed to use external libraries for the project?"}
+{"prompt": "How much does the project weigh on the final grade?"}
+{"prompt": "Can we get some hints for the bonus questions?"}
+{"prompt": "What's the best way to manage our code for the group project?"}
+{"prompt": "How long is the report for the project supposed to be?"}
+{"prompt": "Can I see an example of a good project submission?"}
+{"prompt": "When will we get our grades for the last assignment?"}
+{"prompt": "Is there a demo for the final project?"}
+{"prompt": "What are the main deliverables for the project?"}
+{"prompt": "When is the midterm exam?"}
+{"prompt": "What topics will be covered in the final exam?"}
+{"prompt": "Are the exams open book?"}
+{"prompt": "Does anyone have past exam papers?"}
+{"prompt": "Is the final exam cumulative?"}
+{"prompt": "What's the format of the quiz next week?"}
+{"prompt": "Will there be a review session for the exam?"}
+{"prompt": "How much does the midterm exam contribute to the final grade?"}
+{"prompt": "Can we bring a cheat sheet to the exam?"}
+{"prompt": "How many questions will be on the final exam?"}
+{"prompt": "Are we going to be tested on the optional readings?"}
+{"prompt": "Where can I find practice problems for the exam?"}
+{"prompt": "Is the exam multiple choice or written?"}
+{"prompt": "Will the professor grade on a curve?"}
+{"prompt": "How much time do we have for the exam?"}
+{"prompt": "What's the best way to study for the final exam?"}
+{"prompt": "Can I use a calculator during the exam?"}
+{"prompt": "Will the exam questions be similar to the homework problems?"}
+{"prompt": "When and where is the final exam?"}
+{"prompt": "What's the passing grade for the course?"}
+{"prompt": "What are some good companies for software engineering internships?"}
+{"prompt": "How do I prepare for a technical interview?"}
+{"prompt": "What kind of projects should I have on my portfolio?"}
+{"prompt": "Are there any career fairs happening on campus soon?"}
+{"prompt": "What's the average salary for a new grad software engineer?"}
+{"prompt": "Should I learn C++ or Java for game development?"}
+{"prompt": "What are some good resources for learning about data science?"}
+{"prompt": "How important is a master's degree for a career in AI?"}
+{"prompt": "What are the most in-demand programming languages right now?"}
+{"prompt": "Can someone review my resume?"}
+{"prompt": "How do I network with people in the industry?"}
+{"prompt": "What's the difference between a front-end and a back-end developer?"}
+{"prompt": "Are there any research opportunities in the department?"}
+{"prompt": "What are some good side projects to work on?"}
+{"prompt": "How do I build a strong LinkedIn profile?"}
+{"prompt": "What are the best websites for finding tech jobs?"}
+{"prompt": "Should I specialize in a specific area of computer science?"}
+{"prompt": "What are some common behavioral questions in interviews?"}
+{"prompt": "How do I negotiate my salary?"}
+{"prompt": "What are some good online courses to supplement my degree?"}
+{"prompt": "Anyone want to form a study group for COSC 341?"}
+{"prompt": "What's the best coffee shop on campus to study?"}
+{"prompt": "Are there any hackathons happening this semester?"}
+{"prompt": "Where can I find out about student clubs and organizations?"}
+{"prompt": "Is anyone going to the tech talk next week?"}
+{"prompt": "What's the best way to get around campus?"}
+{"prompt": "Where's the cheapest place to get lunch near the university?"}
+{"prompt": "Are there any student discounts I should know about?"}
+{"prompt": "What are some fun things to do in the city over the weekend?"}
+{"prompt": "How's the wifi in the library?"}
+{"prompt": "Does anyone know a good place to get a haircut around here?"}
+{"prompt": "Where can I print my documents on campus?"}
+{"prompt": "What's the best gym on campus?"}
+{"prompt": "Are there any intramural sports I can join?"}
+{"prompt": "How do I get a parking permit?"}
+{"prompt": "What's the deal with the meal plan?"}
+{"prompt": "Are there any quiet study spots on campus?"}
+{"prompt": "Where can I buy textbooks for cheap?"}
+{"prompt": "What's the best way to make new friends?"}
+{"prompt": "Is it easy to find a part-time job on campus?"}
+{"prompt": "When's the deadline for the data structures assignment?"}
+{"prompt": "Can you help me understand recursion?"}
+{"prompt": "Where can I find old exams for algorithms?"}
+{"prompt": "What's the best way to prepare for the finals?"}
+{"prompt": "Anybody wanna team up for the OS project?"}
+{"prompt": "What companies should I look at for summer internships?"}
+{"prompt": "I'm lost with C pointers, any advice?"}
+{"prompt": "Best way to learn git and version control?"}
+{"prompt": "How to setup the dev environment for the database assignment?"}
+{"prompt": "Can you explain processes vs threads?"}
+{"prompt": "Is the professor curving our grades?"}
+{"prompt": "Does anyone know the due date for the next HW?"}
+{"prompt": "I don't get recursion. Can someone explain it like I'm 5?"}
+{"prompt": "Where do I get past papers for the algo exam?"}
+{"prompt": "What's your study strategy for the final exams?"}
+{"prompt": "Looking for a partner for the operating systems project."}
+{"prompt": "Any recommendations for SWE internship applications?"}
+{"prompt": "Pointers in C are killing me. Help!"}
+{"prompt": "What are some good resources to master git?"}
+{"prompt": "Help with setting up the environment for the DB project please!"}
+{"prompt": "What's the difference between a thread and a process?"}
+{"prompt": "Are grades going to be adjusted?"}
+{"prompt": "Due date for the next data structures assignment?"}
+{"prompt": "Explain recursion to me."}
+{"prompt": "Past exam papers for algorithms, anyone?"}
+{"prompt": "How are you guys studying for the finals?"}
+{"prompt": "Need a project partner for OS."}
+{"prompt": "Where are you guys applying for internships?"}
+{"prompt": "C pointers are so confusing."}
+{"prompt": "How did you learn git?"}
+{"prompt": "Setting up the database project environment - any tips?"}
+{"prompt": "Threads vs processes, what's the deal?"}
+{"prompt": "Is there a curve for this class?"}
+{"prompt": "When is the next data structures homework due?"}
+{"prompt": "Could you explain recursion in a different way?"}
+{"prompt": "Does anyone have access to previous year's algorithm exams?"}
+{"prompt": "What's your game plan for studying for finals?"}
+{"prompt": "Anyone still looking for a partner for the OS final project?"}
+{"prompt": "What are the top companies to intern at for software engineers?"}
+{"prompt": "I'm really struggling with pointers in my C class."}
+{"prompt": "What's the most effective way to get good at git?"}
+{"prompt": "I'm having trouble getting the environment set up for our database project."}
+{"prompt": "Can someone clarify the difference between a process and a thread for me?"}
+{"prompt": "Do you think the professor will scale our grades?"}
+{"prompt": "Hey, what's the due date for our next assignment in data structures?"}
+{"prompt": "I'm not sure I understand recursion, can you explain it to me?"}
+{"prompt": "Does anyone have any past exam papers for the algorithms course they could share?"}
+{"prompt": "How are you all planning to study for the final exams?"}
+{"prompt": "I'm looking for a partner for the operating systems project, anyone interested?"}
+{"prompt": "What are some of the best companies to apply to for a software engineering internship?"}
+{"prompt": "Does anyone have any tips for understanding pointers in C?"}
+{"prompt": "What's the best way to learn how to use git?"}
+{"prompt": "I need some help setting up my development environment for the database project."}
+{"prompt": "Can you explain the main differences between processes and threads?"}
+{"prompt": "Do you think there will be a curve on our final grades?"}
+{"prompt": "Does anyone know when the next assignment for data structures is due?"}
+{"prompt": "Can someone explain the difference between a process and a thread again?"}
+{"prompt": "What are the best resources to prepare for the final exams?"}
+{"prompt": "Is the professor going to grade on a curve?"}
+{"prompt": "Anyone want to form a study group for the operating systems course?"}
+{"prompt": "What are some good companies to apply for internships in the summer?"}
+{"prompt": "Where can I find past exam papers for the algorithms course?"}
+{"prompt": "I'm struggling with pointers in C, any tips?"}
+{"prompt": "What's the best way to learn git?"}
+{"prompt": "How do I set up my environment for the database project?"}
+{"prompt": "What's the difference between an abstract class and an interface?"}
+{"prompt": "How does merge sort work?"}
+{"prompt": "What is the singleton pattern?"}
+{"prompt": "Can you explain normalization in databases?"}
+{"prompt": "What are the different types of joins in SQL?"}
+{"prompt": "How does SSL/TLS work?"}
+{"prompt": "What is the difference between authentication and authorization?"}
+{"prompt": "How do you handle memory leaks in C++?"}
+{"prompt": "What's the difference between a stack and a heap?"}
+{"prompt": "What are some common data structures and algorithms?"}
+{"prompt": "How do you reverse a linked list?"}
+{"prompt": "What is a deadlock?"}
+{"prompt": "Can you explain the OSI model?"}
+{"prompt": "What is dependency injection?"}
+{"prompt": "How do you design a system like Twitter?"}
+{"prompt": "What's the difference between strong and weak typing?"}
+{"prompt": "How do you find the middle element of a linked list in one pass?"}
+{"prompt": "What is agile development?"}
+{"prompt": "Can you explain what a closure is in JavaScript?"}
+{"prompt": "What are the SOLID principles?"}
+{"prompt": "How do you check if a binary tree is a binary search tree?"}
+{"prompt": "What is the CAP theorem?"}
+{"prompt": "How does TCP handshake work?"}
+{"prompt": "What's the difference between virtual DOM and real DOM?"}
+{"prompt": "What are microservices?"}
+{"prompt": "How do you scale a web application?"}
+{"prompt": "What are some common security vulnerabilities in web applications?"}
+{"prompt": "What is containerization and how is it different from virtualization?"}
+{"prompt": "What is Infrastructure as Code (IaC)?"}
+{"prompt": "Can we choose our own groups for the project?"}
+{"prompt": "Is attendance in lectures mandatory?"}
+{"prompt": "Will the slides be available online after the lecture?"}
+{"prompt": "Are there any prerequisites for this course that I should be aware of?"}
+{"prompt": "What is the best way to contact the TA?"}
+{"prompt": "Are office hours going to be online or in-person?"}
+{"prompt": "Is it possible to audit this course?"}
+{"prompt": "What's the policy on using laptops in class?"}
+{"prompt": "How is the final grade calculated?"}
+{"prompt": "Will there be any make-up exams?"}
+{"prompt": "Can I get some feedback on my assignment before I submit it?"}
+{"prompt": "Are there any recommended textbooks for this course?"}
+{"prompt": "What is the expected workload for this course?"}
+{"prompt": "How can I get extra help if I'm struggling?"}
+{"prompt": "Is there a discussion forum for this course?"}
+{"prompt": "Will the lectures be recorded?"}
+{"prompt": "Are we allowed to collaborate on homework assignments?"}
+{"prompt": "What are the learning objectives of this course?"}
+{"prompt": "Is there a course website?"}
+{"prompt": "How can I check my current grade in the course?"}
