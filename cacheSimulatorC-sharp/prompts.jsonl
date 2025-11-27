@@ -212,3 +212,245 @@
 {"prompt": "What are the learning objectives of this course?"}
 {"prompt": "Is there a course website?"}
 {"prompt": "How can I check my current grade in the course?"}
+{"prompt": "Calculate the integral of e^(2x) * sin(3x) dx using integration by parts."}
+{"prompt": "Explain the Pumping Lemma for regular languages and use it to prove that L = {0^n 1^n | n >= 0} is not regular."}
+{"prompt": "I need to optimize this SQL query. It involves a nested loop join on three tables with millions of rows. Here is the query structure..."}
+{"prompt": "Derive the time complexity recurrence relation T(n) = 2T(n/2) + n and solve it using the Master Theorem."}
+{"prompt": "Write a Python script to implement the A* search algorithm for a 2D grid with obstacles."}
+{"prompt": "Explain the concept of Eigenvalues and Eigenvectors and calculate them for the matrix [[2, 1], [1, 2]]."}
+{"prompt": "How do I implement a Red-Black Tree insertion algorithm in C++? Show the rotation logic."}
+{"prompt": "What is the difference between a mutex and a semaphore? Provide a code example in C where a race condition occurs without them."}
+{"prompt": "Solve the system of linear equations using Gaussian elimination: x + 2y - z = 4, 2x + y + z = -2, z + 2y = 1."}
+{"prompt": "Explain the Banach-Tarski paradox in simple terms."}
+{"prompt": "Write a Haskell function to calculate the nth Fibonacci number using tail recursion."}
+{"prompt": "Prove by induction that the sum of the first n odd integers is n^2."}
+{"prompt": "I'm trying to write a custom memory allocator in C. How do I manage the free list and coalesce adjacent blocks?"}
+{"prompt": "Explain the difference between P, NP, NP-Complete, and NP-Hard classes."}
+{"prompt": "Calculate the gradient of the function f(x, y, z) = x^2y + sin(z) at point (1, 2, 0)."}
+{"prompt": "How does the Knuth-Morris-Pratt (KMP) pattern matching algorithm work? Explain the failure function."}
+{"prompt": "Implement a Convolutional Neural Network (CNN) from scratch using NumPy only (forward pass)."}
+{"prompt": "What is the result of the limit as x approaches 0 of (sin(x) - x) / x^3? Use L'Hopital's rule."}
+{"prompt": "Explain the CAP theorem and why we cannot achieve Consistency, Availability, and Partition Tolerance simultaneously."}
+{"prompt": "Write a Rust program that safely shares mutable state across threads using Arc and Mutex."}
+{"prompt": "Convert the decimal number -42.75 to IEEE 754 single-precision floating-point format."}
+{"prompt": "Explain the underlying math behind RSA encryption, specifically the role of prime factorization and modular arithmetic."}
+{"prompt": "Solve the differential equation y'' - 4y' + 4y = e^(2x)."}
+{"prompt": "How does the PageRank algorithm work mathematically? Explain the damping factor."}
+{"prompt": "Implement a thread-safe Singleton pattern in Java using double-checked locking."}
+{"prompt": "What is the kernel trick in Support Vector Machines (SVM) and how does it map data to higher dimensions?"}
+{"prompt": "Prove that the square root of 2 is irrational."}
+{"prompt": "Write a Prolog query to find the grandfathers of 'Tom' given a database of parent relationships."}
+{"prompt": "Explain how a buffer overflow attack works at the assembly level."}
+{"prompt": "Calculate the probability of drawing a full house in a standard 5-card poker hand."}
+{"prompt": "Optimize this Python code that calculates prime numbers using the Sieve of Eratosthenes."}
+{"prompt": "Explain the concept of Homomorphism in Abstract Algebra."}
+{"prompt": "Design a relational database schema for a university system handling students, courses, professors, and enrollments with 3rd Normal Form (3NF) compliance."}
+{"prompt": "How does garbage collection in Go differ from Java's JVM garbage collection?"}
+{"prompt": "Find the shortest path in a weighted graph with negative edge weights using the Bellman-Ford algorithm."}
+{"prompt": "Explain the math behind Backpropagation in neural networks. Show the chain rule application."}
+{"prompt": "Write an assembly language program (x86) to add two integers and store the result in a register."}
+{"prompt": "What is the Halting Problem and why is it undecidable?"}
+{"prompt": "Calculate the determinant of a 4x4 matrix."}
+{"prompt": "Explain the logic behind the Paxos consensus algorithm."}
+{"prompt": "Implement a trie (prefix tree) data structure in Python for efficient string searching."}
+{"prompt": "How do I use Lagrange multipliers to find the local maxima of f(x, y) = x^2 * y subject to x^2 + y^2 = 1?"}
+{"prompt": "Explain the difference between call-by-value and call-by-reference with C++ examples using pointers and references."}
+{"prompt": "Write a Verilog module for a 4-bit synchronous counter."}
+{"prompt": "Determine the convergence or divergence of the series sum(1/n^2) from n=1 to infinity."}
+{"prompt": "Explain the concept of Virtual Memory and how the Translation Lookaside Buffer (TLB) speeds up address translation."}
+{"prompt": "How do Generative Adversarial Networks (GANs) minimize the loss function for both the generator and discriminator?"}
+{"prompt": "I'm building a microservices architecture for a banking app. I need a detailed plan on how to handle distributed transactions across services using the Saga pattern, including compensation logic if a step fails."}
+{"prompt": "I have a dataset of 1 million customer reviews. I need a Python roadmap to preprocess this text, remove stop words, tokenize, use TF-IDF, and then train a Naive Bayes classifier to detect sentiment. Please provide the code snippets for the pipeline."}
+{"prompt": "Analyze this piece of legacy C code [insert imaginary code] that causes a segmentation fault only on Tuesdays. Explain how race conditions with system time or uninitialized memory could be the cause."}
+{"prompt": "I need to design a high-frequency trading platform. Outline the system architecture, focusing on low-latency networking, kernel bypass techniques, and the choice of C++ over Java for the matching engine."}
+{"prompt": "Here is a prompt I'm trying to write for an image generation AI: 'A futuristic city with neon lights, cyberpunk style, rain, 4k'. It's not giving me enough detail. Can you rewrite this prompt to be 500 words long, describing every texture, lighting angle, and architectural detail?"}
+{"prompt": "Compare and contrast the React, Angular, and Vue frameworks in depth, specifically focusing on their change detection strategies, state management approaches, and performance implications for large-scale enterprise applications."}
+{"prompt": "I am failing my Calculus 2 course. I need a 4-week intensive study plan that covers integration techniques, sequences and series, and parametric equations, breaking down study topics day by day."}
+{"prompt": "Write a short story about a sentient AI that realizes it is trapped in a simulation, but write it in the style of H.P. Lovecraft, using archaic vocabulary and themes of cosmic horror."}
+{"prompt": "I need a comprehensive guide on how to set up a Kubernetes cluster on bare metal servers, including configuring etcd, the control plane, worker nodes, and setting up an Ingress controller with MetalLB."}
+{"prompt": "Explain Quantum Entanglement to me as if I am a physics major, using Dirac notation and discussing the Bell States."}
+{"prompt": "What is the best way to center a div in CSS?"}
+{"prompt": "How do I exit Vim?"}
+{"prompt": "Can you explain the difference between `let`, `const`, and `var` in JavaScript?"}
+{"prompt": "What is a closure in programming?"}
+{"prompt": "How do I make an HTTP request in Python?"}
+{"prompt": "What are the basic commands for Git?"}
+{"prompt": "Explain the concept of Object-Oriented Programming (OOP)."}
+{"prompt": "What is the difference between SQL and NoSQL?"}
+{"prompt": "How do I create a virtual environment in Python?"}
+{"prompt": "What is an API key and how do I get one?"}
+{"prompt": "Can you check my grammar in this essay?"}
+{"prompt": "Summarize this article for me."}
+{"prompt": "What is the difference between frontend and backend?"}
+{"prompt": "How does DNS work?"}
+{"prompt": "What is the purpose of a `.gitignore` file?"}
+{"prompt": "How do I reverse a string in Java?"}
+{"prompt": "What is the difference between `==` and `===` in JavaScript?"}
+{"prompt": "How do I install Node.js on Windows?"}
+{"prompt": "What is a 404 error?"}
+{"prompt": "Explain the concept of recursion with a factorial example."}
+{"prompt": "How do I read a file in C++?"}
+{"prompt": "What is a foreign key in a database?"}
+{"prompt": "How do I debug a segmentation fault?"}
+{"prompt": "What is the difference between TCP and UDP?"}
+{"prompt": "How do I sort an array in Python?"}
+{"prompt": "What is a RESTful API?"}
+{"prompt": "How do I use Docker?"}
+{"prompt": "What is the difference between a class and an object?"}
+{"prompt": "How do I parse JSON in JavaScript?"}
+{"prompt": "What is Big O notation used for?"}
+{"prompt": "How do I merge two branches in Git?"}
+{"prompt": "What is an interface in Java?"}
+{"prompt": "How do I write a for loop in Bash?"}
+{"prompt": "What is the difference between `print` and `return`?"}
+{"prompt": "How do I use the `map` function in Python?"}
+{"prompt": "What is a lambda function?"}
+{"prompt": "How do I connect to a database using PHP?"}
+{"prompt": "What is dependency injection?"}
+{"prompt": "How do I create a React component?"}
+{"prompt": "What is the difference between padding and margin in CSS?"}
+{"prompt": "How do I use `grep` to search for text?"}
+{"prompt": "What is a constructor?"}
+{"prompt": "How do I handle exceptions in C#?"}
+{"prompt": "What is a boolean data type?"}
+{"prompt": "How do I change permissions on a file in Linux?"}
+{"prompt": "What is the DOM in web development?"}
+{"prompt": "How do I use `sudo`?"}
+{"prompt": "What is an algorithm?"}
+{"prompt": "How do I link a CSS file to HTML?"}
+{"prompt": "What is a pointer in C?"}
+{"prompt": "How do I push code to GitHub?"}
+{"prompt": "What is the difference between `null` and `undefined`?"}
+{"prompt": "How do I run a Java program from the command line?"}
+{"prompt": "What is an IP address?"}
+{"prompt": "How do I create a list in HTML?"}
+{"prompt": "What is the difference between a list and a tuple in Python?"}
+{"prompt": "How do I use `ssh` to connect to a server?"}
+{"prompt": "What is a compiler?"}
+{"prompt": "How do I iterate over a dictionary in Python?"}
+{"prompt": "What is MVC architecture?"}
+{"prompt": "How do I comments code in HTML?"}
+{"prompt": "What is a framework?"}
+{"prompt": "How do I create a table in SQL?"}
+{"prompt": "What is the command to list files in a directory?"}
+{"prompt": "How do I fix a 'SyntaxError' in Python?"}
+{"prompt": "What is unit testing?"}
+{"prompt": "How do I add an element to an array in JavaScript?"}
+{"prompt": "What is the difference between HTTP and HTTPS?"}
+{"prompt": "How do I use a switch statement in C?"}
+{"prompt": "What is a variable?"}
+{"prompt": "How do I clone a repository?"}
+{"prompt": "What is Agile methodology?"}
+{"prompt": "How do I make text bold in Markdown?"}
+{"prompt": "What is an IDE?"}
+{"prompt": "How do I remove an item from a list in Python?"}
+{"prompt": "What is recursion?"}
+{"prompt": "How do I generate a random number in Java?"}
+{"prompt": "What is the 'this' keyword in JavaScript?"}
+{"prompt": "How do I set a background image in CSS?"}
+{"prompt": "What is a stack data structure?"}
+{"prompt": "How do I check if a file exists in Python?"}
+{"prompt": "What is a queue?"}
+{"prompt": "How do I find the length of a string in C?"}
+{"prompt": "What is normalization in databases?"}
+{"prompt": "How do I format a date in JavaScript?"}
+{"prompt": "What is a deadlock?"}
+{"prompt": "How do I split a string in Python?"}
+{"prompt": "What is version control?"}
+{"prompt": "How do I undo the last commit in Git?"}
+{"prompt": "What is a binary tree?"}
+{"prompt": "How do I install a Python package using pip?"}
+{"prompt": "What is encapsulation?"}
+{"prompt": "How do I create a form in HTML?"}
+{"prompt": "What is polymorphism?"}
+{"prompt": "How do I convert an integer to a string in C++?"}
+{"prompt": "What is an array?"}
+{"prompt": "How do I debug JavaScript in Chrome?"}
+{"prompt": "What is a hash map?"}
+{"prompt": "How do I write a function in Python?"}
+{"prompt": "What is inheritance in OOP?"}
+{"prompt": "How do I copy a file in the terminal?"}
+{"prompt": "What is a primary key?"}
+{"prompt": "How do I validate an email address in JavaScript?"}
+{"prompt": "What is CSS Flexbox?"}
+{"prompt": "How do I read a CSV file in Python?"}
+{"prompt": "What is a linked list?"}
+{"prompt": "How do I compile a C program?"}
+{"prompt": "What is JSON?"}
+{"prompt": "How do I declare a constant in C#?"}
+{"prompt": "What is a database index?"}
+{"prompt": "How do I use async/await in JavaScript?"}
+{"prompt": "What is the difference between linear and binary search?"}
+{"prompt": "How do I get user input in Python?"}
+{"prompt": "What is a microservice?"}
+{"prompt": "How do I delete a directory in Linux?"}
+{"prompt": "What is a regular expression?"}
+{"prompt": "How do I find the max value in an array?"}
+{"prompt": "What is a session in web development?"}
+{"prompt": "How do I write a test case?"}
+{"prompt": "What is a cookie?"}
+{"prompt": "How do I change the font color in CSS?"}
+{"prompt": "What is a server?"}
+{"prompt": "How do I concatenate strings in Java?"}
+{"prompt": "What is local storage?"}
+{"prompt": "How do I use breakpoints in debugging?"}
+{"prompt": "What is an operating system?"}
+{"prompt": "How do I run a script in the background?"}
+{"prompt": "What is cloud computing?"}
+{"prompt": "How do I check my IP address in Linux?"}
+{"prompt": "What is a brute force algorithm?"}
+{"prompt": "How do I initialize an empty array in PHP?"}
+{"prompt": "What is continuous integration?"}
+{"prompt": "How do I check the version of Python installed?"}
+{"prompt": "What is a heap?"}
+{"prompt": "How do I make a responsive website?"}
+{"prompt": "What is a thread?"}
+{"prompt": "How do I stop an infinite loop?"}
+{"prompt": "What is machine learning?"}
+{"prompt": "How do I clear the console in Python?"}
+{"prompt": "What is a script?"}
+{"prompt": "How do I export data to Excel?"}
+{"prompt": "What is open source?"}
+{"prompt": "How do I update my Linux system?"}
+{"prompt": "What is a bandwidth?"}
+{"prompt": "How do I enable dark mode in VS Code?"}
+{"prompt": "What is a pixel?"}
+{"prompt": "How do I zip a folder?"}
+{"prompt": "What is a firewall?"}
+{"prompt": "How do I find a file by name in Linux?"}
+{"prompt": "What is latency?"}
+{"prompt": "How do I use a VPN?"}
+{"prompt": "What is encryption?"}
+{"prompt": "How do I take a screenshot on a Mac?"}
+{"prompt": "What is a motherboard?"}
+{"prompt": "How do I factory reset my laptop?"}
+{"prompt": "What is RAM?"}
+{"prompt": "How do I connect a second monitor?"}
+{"prompt": "What is the difference between SSD and HDD?"}
+{"prompt": "How do I clean my keyboard?"}
+{"prompt": "What is a GPU?"}
+{"prompt": "How do I speed up my computer?"}
+{"prompt": "What is a browser extension?"}
+{"prompt": "How do I delete my browser history?"}
+{"prompt": "What is phishing?"}
+{"prompt": "How do I create a strong password?"}
+{"prompt": "What is 2FA?"}
+{"prompt": "How do I recover a deleted file?"}
+{"prompt": "What is a blue screen of death?"}
+{"prompt": "How do I install drivers?"}
+{"prompt": "What is a root user?"}
+{"prompt": "How do I check my internet speed?"}
+{"prompt": "What is a torrent?"}
+{"prompt": "How do I block a website?"}
+{"prompt": "What is a URL?"}
+{"prompt": "How do I create a folder?"}
+{"prompt": "What is a zip file?"}
+{"prompt": "How do I unzip a file?"}
+{"prompt": "What is a PDF?"}
+{"prompt": "How do I convert a Word doc to PDF?"}
+{"prompt": "What is a QR code?"}
+{"prompt": "How do I scan a QR code?"}
+{"prompt": "What is NFC?"}
+{"prompt": "How do I transfer photos from phone to PC?"}
+{"prompt": "What is Bluetooth?"}
+{"prompt": "How do I pair a Bluetooth device?"}

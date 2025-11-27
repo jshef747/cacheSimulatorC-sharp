@@ -1,6 +1,7 @@
 ﻿using System.Text;
 using System.Text.Json;
 using System.Text.Json.Nodes; // For flexible JSON parsing
+using System.Collections.Generic;
 
 namespace CacheSimulator
 {
@@ -13,6 +14,8 @@ namespace CacheSimulator
         private const string PromptsFile = "prompts.jsonl";
         private const double SimilarityThreshold = 0.8;
         private const int DifficultyThreshold = 3;
+        // Cache limit (LRU capacity)
+        private const int CacheLimit = 100;
 
         // Static HTTP Client (Best practice in C#)
         private static readonly HttpClient HttpClient = new HttpClient();
@@ -44,8 +47,9 @@ namespace CacheSimulator
                 incomingStream.Add(ParseLine(line));
             }
 
-            // The Cache: List of (Text, EmbeddingVector, MetaData)
-            var cache = new List<CacheEntry>();
+            // The Cache: switched from LRU (LinkedList + index) to simple LFU Dictionary
+            var cache = new Dictionary<string, CacheEntry>();
+             int evictions = 0;
 
             Console.WriteLine($"\n--- Starting Smart Router Simulation (Count: {incomingStream.Count}) ---");
             Console.WriteLine($"Hit Condition: (Similarity > {SimilarityThreshold}) OR (Difficulty < {DifficultyThreshold})\n");
@@ -61,14 +65,14 @@ namespace CacheSimulator
             {
                 var item = incomingStream[i];
                 string promptText = item.Text;
-                
+
                 // Truncate for display
                 string displayPrompt = promptText.Length > 40 ? promptText.Substring(0, 40) + "..." : promptText;
                 Console.WriteLine($"[{i + 1}] Processing: \"{displayPrompt}\"");
 
                 // --- Step A: Get Difficulty ---
                 int difficulty;
-                
+
                 // Check if 'difficulty' is in the meta overrides (Python logic)
                 if (item.Meta.ContainsKey("difficulty") && int.TryParse(item.Meta["difficulty"]?.ToString(), out int metaDiff))
                 {
@@ -82,18 +86,19 @@ namespace CacheSimulator
                 // --- Step B: Generate Embedding ---
                 float[] currentEmbedding = await GetEmbeddingAsync(promptText);
 
-                // --- Step C: Check Cache ---
+                // --- Step C: Check Cache (LFU) ---
                 double maxSimilarity = 0.0;
-                string mostSimilarText = "";
-
-                if (cache.Count > 0)
+                string mostSimilarText = string.Empty;
+                CacheEntry? mostSimilarEntry = null;
+                if (cache.Count > 0 && currentEmbedding.Length > 0)
                 {
-                    foreach (var entry in cache)
+                    foreach (var entry in cache.Values)
                     {
                         double sim = CosineSimilarity(currentEmbedding, entry.Vector);
                         if (sim > maxSimilarity)
                         {
                             maxSimilarity = sim;
+                            mostSimilarEntry = entry;
                             mostSimilarText = entry.Text;
                         }
                     }
@@ -108,15 +113,68 @@ namespace CacheSimulator
                     string hitType = isSimilar ? "CACHE MATCH" : "FAST PATH (EASY)";
                     Console.WriteLine($"    ✅ HIT [{hitType}] (Sim: {maxSimilarity:F2} | Diff: {difficulty})");
 
-                    if (isSimilar)
+                    if (isSimilar && mostSimilarEntry != null)
                     {
                         string matchDisplay = mostSimilarText.Length > 40 ? mostSimilarText.Substring(0, 40) + "..." : mostSimilarText;
                         Console.WriteLine($"       Matched: \"{matchDisplay}\"");
                         dbHits++;
+
+                        // Update LFU stats for the matched entry
+                        mostSimilarEntry.UseCount++;
+                        mostSimilarEntry.LastUsed = DateTime.UtcNow;
                     }
                     else
                     {
                         easyHits++;
+                        // For easy hits, add to cache if not present (or refresh if present)
+                        if (currentEmbedding.Length == 0)
+                        {
+                            Console.WriteLine("       (Skipping cache add — empty embedding)");
+                        }
+                        else if (cache.TryGetValue(promptText, out var existingEntry))
+                        {
+                            // Already cached: bump frequency and update recency
+                            existingEntry.UseCount++;
+                            existingEntry.LastUsed = DateTime.UtcNow;
+                        }
+                        else
+                        {
+                            // Add new easy-hit entry to cache (UseCount starts at 1)
+                            var newEntry = new CacheEntry(promptText, currentEmbedding, item.Meta)
+                            {
+                                UseCount = 1,
+                                LastUsed = DateTime.UtcNow
+                            };
+                            cache[promptText] = newEntry;
+
+                            // Evict LFU if needed
+                            if (cache.Count > CacheLimit)
+                            {
+                                // Find minimal UseCount
+                                int minCount = int.MaxValue;
+                                foreach (var e in cache.Values)
+                                {
+                                    if (e.UseCount < minCount) minCount = e.UseCount;
+                                }
+
+                                // Among those, evict the oldest LastUsed
+                                string? evictKey = null;
+                                DateTime oldest = DateTime.MaxValue;
+                                foreach (var kv in cache)
+                                {
+                                    if (kv.Value.UseCount == minCount && kv.Value.LastUsed < oldest)
+                                    {
+                                        oldest = kv.Value.LastUsed;
+                                        evictKey = kv.Key;
+                                    }
+                                }
+                                if (evictKey != null)
+                                {
+                                    cache.Remove(evictKey);
+                                    evictions++;
+                                }
+                            }
+                        }
                     }
                     hits++;
                 }
@@ -126,7 +184,46 @@ namespace CacheSimulator
                     Console.WriteLine("       -> Added to cache.");
                     misses++;
 
-                    cache.Add(new CacheEntry(promptText, currentEmbedding, item.Meta));
+                    // Only add if we have a valid embedding
+                    if (currentEmbedding.Length == 0)
+                    {
+                        Console.WriteLine("       (Not added — empty embedding returned)");
+                    }
+                    else
+                    {
+                        var newEntry = new CacheEntry(promptText, currentEmbedding, item.Meta)
+                        {
+                            UseCount = 1,
+                            LastUsed = DateTime.UtcNow
+                        };
+                        cache[promptText] = newEntry;
+
+                        // Evict LFU if needed
+                        if (cache.Count > CacheLimit)
+                        {
+                            int minCount = int.MaxValue;
+                            foreach (var e in cache.Values)
+                            {
+                                if (e.UseCount < minCount) minCount = e.UseCount;
+                            }
+
+                            string? evictKey = null;
+                            DateTime oldest = DateTime.MaxValue;
+                            foreach (var kv in cache)
+                            {
+                                if (kv.Value.UseCount == minCount && kv.Value.LastUsed < oldest)
+                                {
+                                    oldest = kv.Value.LastUsed;
+                                    evictKey = kv.Key;
+                                }
+                            }
+                            if (evictKey != null)
+                            {
+                                cache.Remove(evictKey);
+                                evictions++;
+                            }
+                        }
+                    }
                 }
                 Console.WriteLine(new string('-', 50));
             }
@@ -143,7 +240,8 @@ namespace CacheSimulator
             {
                 double total = incomingStream.Count;
                 Console.WriteLine($"Optimization Rate: {(hits / total) * 100:F1}%");
-                Console.WriteLine($"Cache Size at End: {cache.Count} items");
+                Console.WriteLine($"Cache Size at End: {cache.Count} items (Limit: {CacheLimit})");
+                Console.WriteLine($"Evictions: {evictions}");
                 Console.WriteLine($"Data base hit rate: {(dbHits / total) * 100:F1}%");
                 Console.WriteLine($"Easy hit rate: {(easyHits / total) * 100:F1}%");
             }
@@ -290,6 +388,12 @@ namespace CacheSimulator
     // Holds the parsed input
     record PromptItem(string Raw, string Text, Dictionary<string, object> Meta);
 
-    // Holds the cached data
-    record CacheEntry(string Text, float[] Vector, Dictionary<string, object> Meta);
+    // Holds the cached data (LFU: tracks usage count and last-used timestamp)
+    record CacheEntry(string Text, float[] Vector, Dictionary<string, object> Meta)
+    {
+        // how many times this entry was used/hit
+        public int UseCount { get; set; } = 1;
+        // last time the entry was used (for tie-breaks)
+        public DateTime LastUsed { get; set; } = DateTime.UtcNow;
+    }
 }
